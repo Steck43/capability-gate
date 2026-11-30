@@ -1,7 +1,7 @@
 # Tooling and test dependencies. The decider (capability_gate.py) needs none of these; it is standard-library only.
 # The one exception: a gate with a signed checkpoint configured (C4, option a3)
 # imports cryptography to check the note's Ed25519 signature.
-PyYAML>=6.0
+PyYAML>=6.0.4
 cryptography>=50.0
 hypothesis>=6.168
 pytest>=9.0.3
