@@ -48,7 +48,7 @@
   "~/.claude/kit/src/git-hooks/commit-msg": "5c64ff3ad577905d3a2f3da502632201b39137e2437b1befd2c1267e971dbd84",
   "~/.claude/kit/src/git-hooks/pre-commit": "0c461fb1945040b782dc21a44b0e9fad5fe20839f89c885936661912b0b0e450",
   "~/.claude/kit/src/git-hooks/pre-push": "8785e58994dddafcd662612247e6de9c51a5b14e768f9f7e84524a6e02336ff9",
-  "~/.claude/settings.json": "9c91882456d6cb8561017eb60d970ab2a933391d80942103b36daf5714472cf6"
+  "~/.claude/settings.json": "b290efd99f527dc35b73be3bbf5dbc26f020011979878b86d5e4323b2be4eb10"
  },
  "git_hooks_dir": "~/.claude/kit/src/git-hooks",
  "hooks_dir": "~/.claude/hooks",
